@@ -1,0 +1,217 @@
+/*Header que diminui ao rolar*/
+/* Usa scroll-driven animations: a animação acompanha a rolagem.
+   Em navegadores sem suporte, o header só fica no tamanho normal. */
+
+@supports (animation-timeline: scroll()) {
+    @keyframes header-encolher {
+        to {
+            padding: 6px 15px;
+            gap: 28px;
+        }
+    }
+
+    @keyframes logo-encolher {
+        to {
+            width: 50px;
+        }
+    }
+
+    .header {
+        animation: header-encolher linear both;
+        animation-timeline: scroll(root);
+        animation-range: 0 150px;
+    }
+
+    .logo-link img {
+        animation: logo-encolher linear both;
+        animation-timeline: scroll(root);
+        animation-range: 0 150px;
+    }
+}
+
+/* Página */
+
+.areas-page {
+    --areas-borda: rgba(148, 163, 184, 0.18);
+
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 48px 20px 64px;
+    color: var(--Text-principal);
+    font-family: var(--fonte-principal);
+    line-height: 1.7;
+}
+
+.areas-page p,
+.areas-page li {
+    color: var(--Text-secundario);
+}
+
+/* Introdução + navegação*/
+
+.areas-hero {
+    max-width: 780px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.areas-hero h1 {
+    font-size: 2.4rem;
+    margin-bottom: 8px;
+}
+
+.areas-hero h2 {
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--detalhes-links);
+    margin-bottom: 16px;
+}
+
+.areas-hero p {
+    margin-bottom: 12px;
+}
+
+.areas-index {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.areas-index a {
+    font-family: var(--fonte-mono);
+    font-size: 0.85rem;
+    color: var(--Text-principal);
+    text-decoration: none;
+    padding: 7px 14px;
+    border: 1px solid var(--areas-borda);
+    border-radius: 999px;
+    background: var(--cards-seccoes);
+    transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+
+.areas-index a:hover,
+.areas-index a:focus-visible {
+    border-color: var(--destaque-botoes);
+    color: var(--detalhes-links);
+}
+
+/* Cards: 2 por linha (do container) quando couber */
+
+.areas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
+    gap: 24px;
+}
+
+.area-card {
+    padding: 24px;
+    background: var(--cards-seccoes);
+    border: 1px solid var(--areas-borda);
+    border-radius: 10px;
+    scroll-margin-top: 90px;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.area-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--destaque-botoes);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.area-card-header {
+    margin-bottom: 12px;
+}
+
+.area-number {
+    display: block;
+    font-family: var(--fonte-mono);
+    font-size: 0.85rem;
+    color: var(--Text-secundario);
+}
+
+.area-card-header h3 {
+    font-size: 1.4rem;
+    line-height: 1.3;
+}
+
+.area-level {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--detalhes-links);
+}
+
+.area-level::before {
+    content: "Dificuldade: ";
+    color: var(--Text-secundario);
+}
+
+.area-card h4 {
+    font-size: 1rem;
+    color: var(--Text-principal);
+    margin: 18px 0 4px;
+}
+
+.tech-list {
+    padding-left: 20px;
+}
+
+.tech-list li {
+    margin-bottom: 3px;
+}
+
+.tech-list strong {
+    color: var(--Text-principal);
+    font-weight: 600;
+}
+
+/* Fechamento */
+
+.areas-closing {
+    max-width: 780px;
+    margin: 56px auto 0;
+    padding-top: 28px;
+    border-top: 1px solid var(--areas-borda);
+    text-align: center;
+}
+
+.areas-closing h2 {
+    margin-bottom: 12px;
+}
+
+.areas-closing p {
+    margin-bottom: 12px;
+}
+
+.areas-closing .areas-cta {
+    color: var(--detalhes-links);
+    font-weight: 600;
+}
+
+/* Responsividade */
+
+@media (max-width: 600px) {
+    .areas-page {
+        padding: 32px 14px 48px;
+    }
+
+    .area-card {
+        padding: 18px;
+    }
+
+    .areas-hero h1 {
+        font-size: 1.9rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .area-card,
+    .areas-index a {
+        transition: none;
+    }
+
+    .area-card:hover {
+        transform: none;
+    }
+}
