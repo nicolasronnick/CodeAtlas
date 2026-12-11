@@ -1,0 +1,484 @@
+:root{
+    --fundo-principal: #0B1120;
+    --cards-seccoes: #151f32;
+    --destaque-botoes: #2563EB;
+    --detalhes-links: #60a5fa;
+    --Text-principal: #f1f5f9;
+    --Text-secundario: #94A3B8;
+
+    --nivel-facil: #22c55e;
+    --nivel-medio: #f59e0b;
+    --nivel-dificil: #ef4444;
+
+    --borda: #1e2a42;
+
+    --fonte-principal: 'Inter', sans-serif;
+    --fonte-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: var(--fundo-principal);
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+
+    width: 100%;
+    padding: 15px;
+    background-color: var(--cards-seccoes);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-link img {
+    width: 100px;
+    height: auto;
+    display: block;
+}
+
+.navegacao {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navegacao a{
+    font-family: var(--fonte-mono);
+    color: var(--Text-principal);
+    text-decoration: none;
+    transition: color .3s;
+}
+
+.navegacao a:hover,
+.navegacao a[aria-current="page"] {
+    color: var(--detalhes-links);
+}
+
+.footer {
+    color: var(--Text-principal);
+    padding: 80px 60px 40px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    font-family: var(--fonte-mono);
+}
+
+.footer h3,
+.footer h4 {
+    margin-bottom: 20px;
+}
+
+.footer p {
+    color: var(--Text-secundario);
+    line-height: 1.6;
+}
+
+.footer a {
+    display: block;
+    color: var(--Text-secundario);
+    text-decoration: none;
+    margin-top: 10px;
+    opacity: .8;
+    transition: .3s;
+}
+
+.footer a:hover {
+    color: var(--detalhes-links);
+    opacity: 1;
+}
+
+.conteudo-principal {
+    min-height: 55vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.apresentacao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.titulo-principal {
+    font-size: 50px;
+    font-weight: 800;
+    margin-bottom: 0px;
+    color: var(--Text-principal);
+    font-family: var(--fonte-principal);
+}
+
+.titulo-descricao {
+    font-size: 25px;
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.6;
+    color: var(--Text-secundario);
+    font-family: var(--fonte-mono);
+}
+
+.linguagens-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.linguagens-icons img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    transition: transform .3s ease;
+}
+
+.linguagens-icons img:hover {
+    transform: scale(1.15);
+}
+
+.exploracao {
+    margin: 100px auto 0;
+    width: 100%;
+    max-width: 1000px;
+}
+
+.exploracao h2 {
+    color: var(--Text-principal);
+    font-family: var(--fonte-principal);
+    font-size: 28px;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.exploracao-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.card-exploracao {
+    background-color: var(--cards-seccoes);
+    padding: 30px;
+    border-radius: 12px;
+    text-align: left;
+    transition: .3s;
+}
+
+.card-exploracao:hover {
+    transform: translateY(-5px);
+}
+
+.card-exploracao h3 {
+    color: var(--detalhes-links);
+    font-family: var(--fonte-mono);
+    margin-bottom: 15px;
+}
+
+.card-exploracao p {
+    color: var(--Text-secundario);
+    font-family: var(--fonte-mono);
+    line-height: 1.6;
+}
+
+.linguagens {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 20px 0;
+}
+
+.linguagens-intro {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.linguagens-intro h1 {
+    font-size: 50px;
+    font-weight: 800;
+    color: var(--Text-principal);
+    font-family: var(--fonte-principal);
+    margin-bottom: 15px;
+}
+
+.linguagens-intro p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+    color: var(--Text-secundario);
+    font-family: var(--fonte-mono);
+}
+
+.linguagens-indice {
+    background-color: var(--cards-seccoes);
+    padding: 25px 30px;
+    border-radius: 12px;
+    margin-bottom: 60px;
+}
+
+.linguagens-indice h2 {
+    color: var(--Text-principal);
+    font-family: var(--fonte-principal);
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.linguagens-indice ol {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.linguagens-indice a {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid var(--borda);
+    border-radius: 999px;
+    color: var(--detalhes-links);
+    font-family: var(--fonte-mono);
+    font-size: 14px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.linguagens-indice a:hover {
+    background-color: var(--destaque-botoes);
+    border-color: var(--destaque-botoes);
+    color: var(--Text-principal);
+}
+
+.linguagens-lista > h2 {
+    color: var(--Text-principal);
+    font-family: var(--fonte-principal);
+    font-size: 28px;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.linguagem {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 30px;
+
+    background-color: var(--cards-seccoes);
+    padding: 35px;
+    border-radius: 12px;
+    border-left: 4px solid var(--destaque-botoes);
+    margin-bottom: 40px;
+
+    scroll-margin-top: 140px;
+    transition: transform .3s;
+}
+
+.linguagem:hover {
+    transform: translateY(-5px);
+}
+
+.linguagem-cabecalho,
+.linguagem-descricao,
+.linguagem-nivel,
+.linguagem-pros-contras {
+    grid-column: 1 / -1;
+}
+
+.linguagem-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--borda);
+}
+
+.linguagem-logo img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    border-radius: 12px;
+    display: block;
+}
+
+.linguagem-cabecalho h3 {
+    color: var(--Text-principal);
+    font-family: var(--fonte-principal);
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.linguagem h4 {
+    color: var(--detalhes-links);
+    font-family: var(--fonte-mono);
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.linguagem p,
+.linguagem li {
+    color: var(--Text-secundario);
+    font-family: var(--fonte-mono);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.linguagem ul {
+    list-style: none;
+}
+
+.linguagem li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 6px;
+}
+
+.linguagem li::before {
+    content: ">";
+    position: absolute;
+    left: 0;
+    color: var(--detalhes-links);
+}
+
+.nivel {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-right: 6px;
+}
+
+.nivel-facil {
+    color: var(--nivel-facil);
+    background-color: rgba(34, 197, 94, .12);
+}
+
+.nivel-medio {
+    color: var(--nivel-medio);
+    background-color: rgba(245, 158, 11, .12);
+}
+
+.nivel-dificil {
+    color: var(--nivel-dificil);
+    background-color: rgba(239, 68, 68, .12);
+}
+
+.linguagem-pros-contras {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.linguagem-pros-contras h4 {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+}
+
+.vantagens,
+.desvantagens {
+    background-color: var(--fundo-principal);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.vantagens {
+    border-top: 3px solid var(--nivel-facil);
+}
+
+.desvantagens {
+    border-top: 3px solid var(--nivel-dificil);
+}
+
+.linguagem h5 {
+    font-family: var(--fonte-principal);
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.vantagens h5 {
+    color: var(--nivel-facil);
+}
+
+.desvantagens h5 {
+    color: var(--nivel-dificil);
+}
+
+.vantagens li::before {
+    content: "+";
+    color: var(--nivel-facil);
+}
+
+.desvantagens li::before {
+    content: "-";
+    color: var(--nivel-dificil);
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navegacao {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .titulo-principal,
+    .linguagens-intro h1 {
+        font-size: 36px;
+    }
+
+    .titulo-descricao {
+        font-size: 18px;
+    }
+
+    .exploracao-grid,
+    .linguagem,
+    .linguagem-pros-contras {
+        grid-template-columns: 1fr;
+    }
+
+    .linguagem {
+        padding: 25px;
+        scroll-margin-top: 180px;
+    }
+
+    .footer {
+        padding: 60px 20px 30px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
