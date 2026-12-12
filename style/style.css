@@ -6,7 +6,6 @@
     --Text-principal: #f1f5f9;
     --Text-secundario: #94A3B8;
 
-     /* Fontes */
     --fonte-principal: 'Inter', sans-serif;
     --fonte-mono: 'JetBrains Mono', monospace;
 }
@@ -79,7 +78,6 @@ body{
     transition: .3s;
 }
 
-/*Estilizando o Index.html */
 .conteudo-principal {
     min-height: 55vh;
     display: flex;
