@@ -1,0 +1,339 @@
+:root{
+    --fundo-principal: #0B1120;
+    --cards-seccoes: #151f32;
+    --destaque-botoes: #2563EB;
+    --detalhes-links: #60a5fa;
+    --Text-principal: #f1f5f9;
+    --Text-secundario: #94A3B8;
+
+     /* Fontes */
+    --fonte-principal: 'Inter', sans-serif;
+    --fonte-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--fundo-principal);
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+
+    width: 100%;
+    padding: 15px;
+    background-color: var(--cards-seccoes);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-link img {
+    width: 100px;
+    height: auto;
+    display: block;
+}
+
+.navegacao {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navegacao a{
+    font-family: var(--fonte-mono);
+    color: var(--Text-principal);
+}
+
+.footer {
+    color: var(--Text-principal);
+    padding: 80px 60px 40px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    font-family: monospace;
+}
+
+.footer h3,
+.footer h4 {
+    margin-bottom: 20px;
+}
+
+.footer a {
+    display: block;
+    color: var(--Text-secundario);
+    text-decoration: none;
+    margin-top: 10px;
+    opacity: .8;
+    transition: .3s;
+}
+
+.apresentacao-inicial{
+    margin-top: 100px;
+}
+
+.titulo-principal{
+    color: var(--Text-principal);
+    font-family: var(--fonte-principal);
+    font-size: 50px;
+    text-align: center;
+}
+
+.descricao{
+    color: var(--Text-secundario);
+    font-family: var(--fonte-mono);
+    text-align: center;
+    max-width: 700px;
+    margin: 20px auto;
+    font-size: 20px;
+}
+
+.frase-destaque{
+    color: var(--detalhes-links);
+    font-family: var(--fonte-principal);
+    font-size: 20px;
+    margin-top: 35px;
+    text-align: center;
+}
+
+.palavras-chave {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.palavras-chave span{
+    color: var(--Text-principal);
+    background-color: var(--cards-seccoes);
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-family: var(--fonte-mono);
+    font-size: 14px;
+
+    transition: 0.3s ease;
+    cursor: default;
+}
+
+.palavras-chave span:hover{
+    background-color: var(--destaque-botoes);
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.3);
+}
+
+.apresentacao-equipe{
+    margin-top: 100px;
+}
+
+.titulo-eqp{
+    color: var(--Text-principal);
+    font-family: var(--fonte-principal);
+    text-align: center;
+    font-size: 45px;
+}
+
+.descricao-eqp{
+    color: var(--Text-secundario);
+    font-family: var(--fonte-mono);
+    text-align: center;
+    max-width: 700px;
+    margin: 20px auto;
+    font-size: 20px;
+}
+
+.descricao-eqp span{
+    color: var(--destaque-botoes);
+}
+
+
+/* Seção dos integrantes */
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+/* Card individual */
+.cards .card {
+    width: 280px;
+    background-color: var(--cards-seccoes);
+    border: 1px solid rgba(96, 165, 250, 0.3);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    font-family: var(--fonte-principal);
+    transition: all 0.3s ease;
+    box-shadow: 0 0 20px rgba(37, 99, 235, 0.12);
+}
+
+/* Efeito ao passar o mouse */
+.cards .card:hover {
+    transform: translateY(-10px);
+    border-color: var(--detalhes-links);
+    box-shadow: 0 0 30px rgba(37, 99, 235, 0.3);
+}
+
+/* Imagem de perfil */
+.profile-img {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.profile-img img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--destaque-botoes);
+    box-shadow: 0 0 15px rgba(37, 99, 235, 0.35);
+}
+
+/* Nome do integrante */
+.tittle {
+    color: var(--Text-principal);
+    font-family: var(--fonte-principal);
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Descrição */
+.about {
+    color: var(--Text-secundario);
+    font-family: var(--fonte-mono);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Ícones das redes sociais */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.social-icons a {
+    color: var(--Text-secundario);
+    font-size: 25px;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: var(--detalhes-links);
+    transform: scale(1.2);
+}
+
+.descricao-final{
+    margin-top: 100px;
+}
+
+.titulo-final{
+    color: var(--Text-principal);
+    font-family: var(--fonte-principal);
+    font-size: 50px;
+    text-align: center;
+}
+
+.titulo-final span{
+    color: var(--detalhes-links);
+}
+
+.descricao-final{
+    color: var(--Text-secundario);
+    font-family: var(--fonte-mono);
+    text-align: center;
+    font-size: 20px;
+    margin: 20px auto;
+}
+
+
+.sobre-codeatlas {
+    margin-top: 100px;
+    padding: 0 60px;
+}
+
+.titulo-sobre {
+    color: var(--Text-principal);
+    font-family: var(--fonte-principal);
+    font-size: 40px;
+    text-align: center;
+}
+
+.descricao-sobre {
+    color: var(--Text-secundario);
+    font-family: var(--fonte-mono);
+    font-size: 17px;
+    text-align: center;
+    max-width: 750px;
+    margin: 20px auto 50px;
+    line-height: 1.7;
+}
+
+.cards-sobre {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+    margin-top: 80px;
+}
+
+.card-sobre {
+    background-color: var(--cards-seccoes);
+    border: 1px solid rgba(96, 165, 250, 0.3);
+    border-radius: 12px;
+    padding: 30px;
+    font-family: var(--fonte-principal);
+    transition: 0.3s ease;
+}
+
+.card-sobre i {
+    color: var(--detalhes-links);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.card-sobre h3 {
+    color: var(--Text-principal);
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.card-sobre p {
+    color: var(--Text-secundario);
+    font-family: var(--fonte-mono);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.card-sobre:hover {
+    transform: translateY(-7px);
+    border-color: var(--detalhes-links);
+    box-shadow: 0 0 20px rgba(37, 99, 235, 0.2);
+}
+
+.frase-final-sobre {
+    color: var(--detalhes-links);
+    font-family: var(--fonte-principal);
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 50px;
+    padding-bottom: 20px;
+}
