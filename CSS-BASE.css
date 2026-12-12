@@ -8,6 +8,36 @@
     --fonte-principal: 'Inter', sans-serif;
     --fonte-mono: 'JetBrains Mono', monospace;
 }
+/*Header que diminui ao rolar*/
+/* Usa scroll-driven animations: a animação acompanha a rolagem.
+   Em navegadores sem suporte, o header só fica no tamanho normal. */
+
+@supports (animation-timeline: scroll()) {
+    @keyframes header-encolher {
+        to {
+            padding: 6px 15px;
+            gap: 28px;
+        }
+    }
+
+    @keyframes logo-encolher {
+        to {
+            width: 50px;
+        }
+    }
+
+    .header {
+        animation: header-encolher linear both;
+        animation-timeline: scroll(root);
+        animation-range: 0 150px;
+    }
+
+    .logo-link img {
+        animation: logo-encolher linear both;
+        animation-timeline: scroll(root);
+        animation-range: 0 150px;
+    }
+}
 
 * {
     margin: 0;
