@@ -6,7 +6,6 @@
     --Text-principal: #f1f5f9;
     --Text-secundario: #94A3B8;
 
-     /* Fontes */
     --fonte-principal: 'Inter', sans-serif;
     --fonte-mono: 'JetBrains Mono', monospace;
 }
@@ -157,7 +156,6 @@ body{
 }
 
 
-/* Seção dos integrantes */
 .cards {
     display: flex;
     justify-content: center;
@@ -167,7 +165,6 @@ body{
     padding: 0 20px;
 }
 
-/* Card individual */
 .cards .card {
     width: 280px;
     background-color: var(--cards-seccoes);
@@ -180,14 +177,12 @@ body{
     box-shadow: 0 0 20px rgba(37, 99, 235, 0.12);
 }
 
-/* Efeito ao passar o mouse */
 .cards .card:hover {
     transform: translateY(-10px);
     border-color: var(--detalhes-links);
     box-shadow: 0 0 30px rgba(37, 99, 235, 0.3);
 }
 
-/* Imagem de perfil */
 .profile-img {
     display: flex;
     justify-content: center;
@@ -203,7 +198,6 @@ body{
     box-shadow: 0 0 15px rgba(37, 99, 235, 0.35);
 }
 
-/* Nome do integrante */
 .tittle {
     color: var(--Text-principal);
     font-family: var(--fonte-principal);
@@ -212,7 +206,6 @@ body{
     margin-bottom: 10px;
 }
 
-/* Descrição */
 .about {
     color: var(--Text-secundario);
     font-family: var(--fonte-mono);
@@ -220,7 +213,6 @@ body{
     margin-bottom: 25px;
 }
 
-/* Ícones das redes sociais */
 .social-icons {
     display: flex;
     justify-content: center;
