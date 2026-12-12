@@ -1,2 +1,935 @@
-ADICIONE O CSS-BASE COM ESSA LINHA NO HEAD
-<link rel="stylesheet" href="../CSS-BASE.css">
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Linha do tempo da história da programação: de Ada Lovelace e da Máquina Analítica às linguagens modernas, à web, à computação em nuvem e à inteligência artificial.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=JetBrains+Mono:wght@100..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../CSS-BASE.css">
+    <link rel="stylesheet" href="../style/Historia.css">
+    <title>História | CodeAtlas</title>
+</head>
+
+<body>
+    <header class="header">
+        <section class="header-content">
+            <a class="logo-link" href="index.html">
+                <img src="../assets/img/Logo.png" alt="Logo do CodeAtlas">
+            </a>
+        </section>
+
+        <nav class="navegacao" aria-label="Navegação principal">
+            <a href="index.html">Home</a>
+            <a href="Linguagens.html">Linguagens</a>
+            <a href="Areas.html">Áreas</a>
+            <a href="Historia.html" aria-current="page">História</a>
+            <a href="Contatos.html">Contatos</a>
+        </nav>
+    </header>
+
+    <main class="historia">
+
+        <section class="historia-hero">
+            <p class="historia-etiqueta">Linha do tempo</p>
+            <h1>A História da Programação</h1>
+            <p class="historia-subtitulo">Dos cartões perfurados à inteligência artificial</p>
+
+            <p>
+                A programação nasceu muito antes do primeiro computador eletrônico. Ela começou como uma ideia:
+                a de que uma máquina poderia executar instruções escritas por uma pessoa. Desde então, cada década
+                trouxe novas linguagens, novas formas de pensar e novas maneiras de usar o computador.
+            </p>
+            <p>
+                Nesta linha do tempo, percorremos os principais marcos da computação e da programação, do século XIX
+                aos dias de hoje. Para cada período, você encontra o contexto histórico, as personalidades que
+                marcaram a época, as tecnologias e linguagens que surgiram, as características de cada avanço e o
+                legado que ele deixou para a computação moderna.
+            </p>
+
+            <nav class="historia-indice" aria-label="Índice dos períodos históricos">
+                <ol>
+                    <li><a href="#ada-lovelace"><span>1843</span> Ada Lovelace</a></li>
+                    <li><a href="#valvulas"><span>1936–1945</span> Era das válvulas</a></li>
+                    <li><a href="#primeiras-linguagens"><span>1945–1959</span> Alto nível</a></li>
+                    <li><a href="#estruturacao"><span>1960–1979</span> Estruturação</a></li>
+                    <li><a href="#computadores-pessoais"><span>1980–1989</span> Computador pessoal</a></li>
+                    <li><a href="#web"><span>1990–1999</span> A Web</a></li>
+                    <li><a href="#web2-mobile"><span>2000–2009</span> Web 2.0 e mobile</a></li>
+                    <li><a href="#nuvem-dados"><span>2010–2019</span> Nuvem e dados</a></li>
+                    <li><a href="#ia-generativa"><span>2020–hoje</span> IA generativa</a></li>
+                </ol>
+            </nav>
+        </section>
+
+        <ol class="linha-do-tempo">
+
+            <li class="marco">
+                <article class="marco-artigo" id="ada-lovelace" aria-labelledby="titulo-ada-lovelace">
+                    <header class="marco-cabecalho">
+                        <p class="marco-periodo">1843</p>
+                        <h2 id="titulo-ada-lovelace">Ada Lovelace e a Máquina Analítica</h2>
+                    </header>
+
+                    <div class="marco-corpo">
+                        <figure class="marco-figura">
+                            <img src="../assets/img/historia/ada-lovelace.png"
+                                alt="Daguerreótipo de Ada Lovelace feito em 1843" loading="lazy" decoding="async">
+                            <figcaption>Ada Lovelace em daguerreótipo de 1843, o mesmo ano em que publicou suas notas
+                                sobre a Máquina Analítica.</figcaption>
+                        </figure>
+
+                        <div class="marco-texto">
+                            <section class="marco-secao">
+                                <h3>Contexto histórico</h3>
+                                <p>
+                                    O século XIX foi marcado pela Revolução Industrial e pela mecanização da
+                                    produção. Em 1801, o tear de Joseph-Marie Jacquard já usava cartões perfurados
+                                    para controlar padrões de tecido, mostrando que uma máquina podia seguir
+                                    instruções registradas em um meio físico. Inspirado nessa ideia, o matemático
+                                    Charles Babbage projetou a Máquina Diferencial e, depois, a Máquina Analítica,
+                                    um projeto mecânico com unidade de cálculo, memória, entrada por cartões e
+                                    impressão de resultados. A máquina nunca foi construída em escala na época,
+                                    por limitações de engenharia e de financiamento.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Personalidades e pioneiros</h3>
+                                <ul class="marco-lista">
+                                    <li><strong>Charles Babbage:</strong> projetou a Máquina Analítica, considerada
+                                        um ancestral dos computadores programáveis.</li>
+                                    <li><strong>Ada Lovelace:</strong> traduziu o artigo de Menabrea sobre a máquina e
+                                        acrescentou notas próprias, muito maiores que o texto original.</li>
+                                    <li><strong>Luigi Federico Menabrea:</strong> engenheiro italiano cujo artigo
+                                        descrevia o funcionamento da Máquina Analítica.</li>
+                                    <li><strong>Joseph-Marie Jacquard:</strong> criador do tear programável por
+                                        cartões perfurados.</li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Tecnologias e linguagens surgidas</h3>
+                                <ul class="marco-tecnologias">
+                                    <li>Cartões perfurados</li>
+                                    <li>Máquina Analítica</li>
+                                    <li>Nota G</li>
+                                    <li>Algoritmo dos números de Bernoulli</li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Principais marcos e características</h3>
+                                <p>
+                                    Na chamada "Nota G", Ada descreveu passo a passo um algoritmo para calcular os
+                                    números de Bernoulli na Máquina Analítica. Por isso, esse texto é considerado a
+                                    primeira descrição publicada de um programa de computador. Ela também percebeu
+                                    que a máquina poderia manipular símbolos, e não apenas números, chegando a
+                                    imaginar que ela poderia compor música.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Impacto e legado</h3>
+                                <p>
+                                    Ada Lovelace antecipou a separação entre a máquina e as instruções que ela
+                                    executa, ideia que hoje chamamos de software. Em sua homenagem, o Departamento de
+                                    Defesa dos Estados Unidos criou a linguagem Ada em 1980, e o Ada Lovelace Day
+                                    celebra mulheres na ciência e na tecnologia.
+                                </p>
+                            </section>
+                        </div>
+                    </div>
+                </article>
+            </li>
+
+            <li class="marco">
+                <article class="marco-artigo" id="valvulas" aria-labelledby="titulo-valvulas">
+                    <header class="marco-cabecalho">
+                        <p class="marco-periodo">1936–1945</p>
+                        <h2 id="titulo-valvulas">Fundamentos teóricos e a era das válvulas</h2>
+                    </header>
+
+                    <div class="marco-corpo">
+                        <figure class="marco-figura">
+                            <img src="../assets/img/historia/eniac-valvula.jpg"
+                                alt="Técnica trocando uma válvula do computador ENIAC" loading="lazy"
+                                decoding="async">
+                            <figcaption>Troca de uma válvula do ENIAC, que tinha cerca de 17.500 válvulas e pesava
+                                mais de 27 toneladas.</figcaption>
+                        </figure>
+
+                        <div class="marco-texto">
+                            <section class="marco-secao">
+                                <h3>Contexto histórico</h3>
+                                <p>
+                                    Entre as décadas de 1930 e 1940, o mundo passava pela Grande Depressão e pela
+                                    Segunda Guerra Mundial. Governos precisavam calcular tabelas balísticas, decifrar
+                                    mensagens criptografadas e processar grandes volumes de dados científicos. Os
+                                    computadores da época usavam válvulas eletrônicas, componentes grandes, quentes e
+                                    sujeitos a falhas, que ocupavam salas inteiras.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Personalidades e pioneiros</h3>
+                                <ul class="marco-lista">
+                                    <li><strong>Alan Turing:</strong> formalizou o conceito de máquina universal em
+                                        1936 e trabalhou na quebra da cifra Enigma em Bletchley Park.</li>
+                                    <li><strong>Alonzo Church:</strong> desenvolveu o cálculo lambda, base teórica da
+                                        programação funcional.</li>
+                                    <li><strong>Konrad Zuse:</strong> construiu o Z3 em 1941 e projetou a linguagem
+                                        Plankalkül.</li>
+                                    <li><strong>Tommy Flowers:</strong> criou o Colossus, usado para decifrar mensagens
+                                        alemãs.</li>
+                                    <li><strong>John Mauchly e J. Presper Eckert:</strong> lideraram a construção do
+                                        ENIAC.</li>
+                                    <li><strong>Kay McNulty, Betty Jennings, Betty Snyder, Marlyn Wescoff, Fran Bilas
+                                            e Ruth Lichterman:</strong> programadoras do ENIAC, responsáveis por
+                                        configurar a máquina.</li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Tecnologias e linguagens surgidas</h3>
+                                <ul class="marco-tecnologias">
+                                    <li>Máquina de Turing</li>
+                                    <li>Z3</li>
+                                    <li>Colossus</li>
+                                    <li>Harvard Mark I</li>
+                                    <li>ENIAC</li>
+                                    <li>Assembly</li>
+                                    <li>Plankalkül</li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Principais marcos e características</h3>
+                                <p>
+                                    O ENIAC foi programado por mulheres que ligavam cabos e ajustavam chaves para
+                                    definir cada cálculo, um trabalho lento e trabalhoso. Em 1945, Konrad Zuse
+                                    finalizou o Plankalkül, a primeira linguagem de alto nível projetada, embora só
+                                    tenha sido publicada em 1972. A Máquina de Turing, por sua vez, definiu os limites
+                                    do que pode ser calculado, fundamento da ciência da computação.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Impacto e legado</h3>
+                                <p>
+                                    Essa época provou que máquinas eletrônicas podiam resolver problemas complexos
+                                    em alta velocidade e separou definitivamente a programação da montagem física dos
+                                    circuitos. A teoria de Turing e o conceito de algoritmo continuam na base de
+                                    toda a computação atual.
+                                </p>
+                            </section>
+                        </div>
+                    </div>
+                </article>
+            </li>
+
+            <li class="marco">
+                <article class="marco-artigo" id="primeiras-linguagens" aria-labelledby="titulo-primeiras-linguagens">
+                    <header class="marco-cabecalho">
+                        <p class="marco-periodo">1945–1959</p>
+                        <h2 id="titulo-primeiras-linguagens">Programa armazenado e as primeiras linguagens de alto nível
+                        </h2>
+                    </header>
+
+                    <div class="marco-corpo">
+                        <figure class="marco-figura">
+                            <img src="../assets/img/historia/grace-hopper.jpg"
+                                alt="Retrato da contra-almirante Grace Hopper, pioneira das linguagens de programação"
+                                loading="lazy" decoding="async">
+                            <figcaption>Grace Hopper, criadora do compilador A-0 e uma das responsáveis pela criação do
+                                COBOL.</figcaption>
+                        </figure>
+
+                        <div class="marco-texto">
+                            <section class="marco-secao">
+                                <h3>Contexto histórico</h3>
+                                <p>
+                                    No pós-guerra, a Guerra Fria impulsionou investimentos em computação, e o setor
+                                    começou a se comercializar. Em 1945, o relatório do EDVAC descreveu a arquitetura
+                                    de programa armazenado: as instruções passariam a ficar na memória, junto com os
+                                    dados. A partir daí, escrever programas deixou de significar recabeamentar
+                                    máquinas e passou a significar escrever instruções.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Personalidades e pioneiros</h3>
+                                <ul class="marco-lista">
+                                    <li><strong>John von Neumann:</strong> consolidou a arquitetura de programa
+                                        armazenado.</li>
+                                    <li><strong>Grace Hopper:</strong> defendeu linguagens mais legíveis e criou o
+                                        compilador A-0.</li>
+                                    <li><strong>John Backus:</strong> liderou a equipe que criou o FORTRAN na IBM.</li>
+                                    <li><strong>John McCarthy:</strong> criou o LISP e os fundamentos da inteligência
+                                        artificial.</li>
+                                    <li><strong>Comitê CODASYL:</strong> grupo responsável pela especificação do COBOL.
+                                    </li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Tecnologias e linguagens surgidas</h3>
+                                <ul class="marco-tecnologias">
+                                    <li>Arquitetura de von Neumann</li>
+                                    <li>Short Code</li>
+                                    <li>A-0</li>
+                                    <li>FORTRAN</li>
+                                    <li>LISP</li>
+                                    <li>ALGOL 58 e ALGOL 60</li>
+                                    <li>COBOL</li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Principais marcos e características</h3>
+                                <p>
+                                    Os compiladores tornaram viável escrever código com palavras e fórmulas em vez de
+                                    instruções de máquina. O FORTRAN, lançado em 1957, mostrou que um programa
+                                    compilado podia ser quase tão rápido quanto um escrito diretamente em assembly.
+                                    O LISP trouxe a ideia de funções como valores e a recursão. O COBOL aproximou a
+                                    computação do mundo dos negócios, enquanto o ALGOL introduziu a gramática formal
+                                    (BNF) e os blocos de código.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Impacto e legado</h3>
+                                <p>
+                                    A separação entre a linguagem e a máquina permitiu que programas fossem portados
+                                    entre computadores diferentes. FORTRAN, COBOL e LISP seguem em uso décadas depois,
+                                    e a ideia de escrever código legível por humanos é a base de todas as linguagens
+                                    modernas.
+                                </p>
+                            </section>
+                        </div>
+                    </div>
+                </article>
+            </li>
+
+            <li class="marco">
+                <article class="marco-artigo" id="estruturacao" aria-labelledby="titulo-estruturacao">
+                    <header class="marco-cabecalho">
+                        <p class="marco-periodo">1960–1979</p>
+                        <h2 id="titulo-estruturacao">Estruturação, sistemas operacionais e redes</h2>
+                    </header>
+
+                    <div class="marco-corpo">
+                        <figure class="marco-figura">
+                            <img src="../assets/img/historia/pdp-11.jpg"
+                                alt="Minicomputador PDP-11 de 1973, em exposição no Museu Técnico de Viena"
+                                loading="lazy" decoding="async">
+                            <figcaption>Um PDP-11, o minicomputador em que o Unix e a linguagem C foram desenvolvidos.
+                            </figcaption>
+                        </figure>
+
+                        <div class="marco-texto">
+                            <section class="marco-secao">
+                                <h3>Contexto histórico</h3>
+                                <p>
+                                    Foram anos de corrida espacial, expansão dos mainframes e início das redes de
+                                    computadores. Em 1964, a IBM lançou a família System/360, que permitia rodar o
+                                    mesmo software em máquinas de portes diferentes. Em 1968, uma conferência da OTAN
+                                    popularizou a expressão "crise do software", diante da dificuldade de construir
+                                    sistemas grandes e confiáveis. Em 1969, a ARPANET conectou seus primeiros nós.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Personalidades e pioneiros</h3>
+                                <ul class="marco-lista">
+                                    <li><strong>Edsger Dijkstra:</strong> defendeu a programação estruturada e a
+                                        disciplina na escrita de código.</li>
+                                    <li><strong>Dennis Ritchie e Ken Thompson:</strong> criaram o Unix e a linguagem C.
+                                    </li>
+                                    <li><strong>Niklaus Wirth:</strong> criou o Pascal, voltado ao ensino de boas
+                                        práticas.</li>
+                                    <li><strong>Margaret Hamilton:</strong> liderou o desenvolvimento do software de
+                                        voo do programa Apollo.</li>
+                                    <li><strong>Alan Kay:</strong> idealizou a programação orientada a objetos e a
+                                        interface gráfica no Xerox PARC.</li>
+                                    <li><strong>Edgar F. Codd:</strong> propôs o modelo relacional de bancos de dados.
+                                    </li>
+                                    <li><strong>Vint Cerf e Bob Kahn:</strong> criaram o protocolo TCP/IP.</li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Tecnologias e linguagens surgidas</h3>
+                                <ul class="marco-tecnologias">
+                                    <li>BASIC</li>
+                                    <li>Simula 67</li>
+                                    <li>Pascal</li>
+                                    <li>Unix</li>
+                                    <li>C</li>
+                                    <li>Smalltalk</li>
+                                    <li>Prolog</li>
+                                    <li>SQL</li>
+                                    <li>TCP/IP</li>
+                                    <li>Ethernet</li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Principais marcos e características</h3>
+                                <p>
+                                    A programação estruturada substituiu o uso indiscriminado de desvios por blocos
+                                    claros e funções. O Unix, escrito em C, mostrou que um sistema operacional podia
+                                    ser portado para outras máquinas, algo revolucionário. O Simula 67 introduziu
+                                    classes e objetos, e o Smalltalk aprofundou a orientação a objetos. O software do
+                                    Apollo 11, desenvolvido sob a liderança de Margaret Hamilton, pousou na Lua em
+                                    1969.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Impacto e legado</h3>
+                                <p>
+                                    Unix e C estão na origem de praticamente todos os sistemas operacionais e
+                                    linguagens modernas. A ARPANET se transformou na internet, e os conceitos de
+                                    estruturação, modularização e orientação a objetos continuam centrais no
+                                    desenvolvimento de software.
+                                </p>
+                            </section>
+                        </div>
+                    </div>
+                </article>
+            </li>
+
+            <li class="marco">
+                <article class="marco-artigo" id="computadores-pessoais" aria-labelledby="titulo-computadores-pessoais">
+                    <header class="marco-cabecalho">
+                        <p class="marco-periodo">1980–1989</p>
+                        <h2 id="titulo-computadores-pessoais">Computadores pessoais e a explosão do software</h2>
+                    </header>
+
+                    <div class="marco-corpo">
+                        <figure class="marco-figura">
+                            <img src="../assets/img/historia/ibm-pc-5150.jpg"
+                                alt="Computador pessoal IBM PC 5150, lançado em 1981" loading="lazy"
+                                decoding="async">
+                            <figcaption>O IBM PC 5150, de 1981, ajudou a definir o padrão dos computadores pessoais.
+                            </figcaption>
+                        </figure>
+
+                        <div class="marco-texto">
+                            <section class="marco-secao">
+                                <h3>Contexto histórico</h3>
+                                <p>
+                                    Os microprocessadores baratearam a computação e levaram o computador para
+                                    escritórios, escolas e casas. Surgiram revistas com listagens de programas,
+                                    bulletin boards (BBS) e um mercado de software comercial em rápida expansão. A
+                                    disputa entre plataformas — Apple, IBM, Commodore — definiu padrões que duram até
+                                    hoje.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Personalidades e pioneiros</h3>
+                                <ul class="marco-lista">
+                                    <li><strong>Steve Wozniak e Steve Jobs:</strong> criaram o Apple II, um dos
+                                        primeiros computadores pessoais de sucesso.</li>
+                                    <li><strong>Bill Gates e Paul Allen:</strong> fundaram a Microsoft e licenciaram o
+                                        MS-DOS para a IBM.</li>
+                                    <li><strong>Bjarne Stroustrup:</strong> criou o C++, unindo orientação a objetos e
+                                        desempenho.</li>
+                                    <li><strong>Richard Stallman:</strong> iniciou o projeto GNU e o movimento do
+                                        software livre.</li>
+                                    <li><strong>Anders Hejlsberg:</strong> criou o Turbo Pascal, popularizando
+                                        ambientes integrados de desenvolvimento.</li>
+                                    <li><strong>Larry Wall:</strong> criou o Perl, forte no processamento de texto.
+                                    </li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Tecnologias e linguagens surgidas</h3>
+                                <ul class="marco-tecnologias">
+                                    <li>MS-DOS</li>
+                                    <li>Ada</li>
+                                    <li>C++</li>
+                                    <li>Objective-C</li>
+                                    <li>Turbo Pascal</li>
+                                    <li>GNU e GPL</li>
+                                    <li>HyperCard</li>
+                                    <li>Perl</li>
+                                    <li>Windows 1.0</li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Principais marcos e características</h3>
+                                <p>
+                                    O computador pessoal deixou de ser um experimento de laboratório e virou produto
+                                    de consumo. As interfaces gráficas, popularizadas pelo Macintosh em 1984,
+                                    aproximaram a informática do público geral. Em 1983, o projeto GNU inaugurou a
+                                    discussão sobre liberdade de uso e compartilhamento de software, e a licença GPL,
+                                    de 1989, formalizou esse modelo.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Impacto e legado</h3>
+                                <p>
+                                    A década democratizou o acesso à programação e consolidou o software como
+                                    indústria. A tensão entre software proprietário e software livre, iniciada aqui,
+                                    moldou a economia da tecnologia nas décadas seguintes.
+                                </p>
+                            </section>
+                        </div>
+                    </div>
+                </article>
+            </li>
+
+            <li class="marco">
+                <article class="marco-artigo" id="web" aria-labelledby="titulo-web">
+                    <header class="marco-cabecalho">
+                        <p class="marco-periodo">1990–1999</p>
+                        <h2 id="titulo-web">A World Wide Web e a programação para todos</h2>
+                    </header>
+
+                    <div class="marco-corpo">
+                        <figure class="marco-figura">
+                            <img src="../assets/img/historia/tim-berners-lee.jpg"
+                                alt="Tim Berners-Lee em evento da Web Summit" loading="lazy" decoding="async">
+                            <figcaption>Tim Berners-Lee, criador da World Wide Web no CERN, em imagem de 2025.
+                            </figcaption>
+                        </figure>
+
+                        <div class="marco-texto">
+                            <section class="marco-secao">
+                                <h3>Contexto histórico</h3>
+                                <p>
+                                    Com o fim da Guerra Fria, a internet começou a se abrir para uso comercial. Em
+                                    1989, Tim Berners-Lee propôs no CERN um sistema de documentos interligados por
+                                    hipertexto. Em 1991, o primeiro site entrou no ar. Navegadores como o Mosaic (1993)
+                                    e o Netscape (1994) tornaram a web acessível ao público, dando início ao boom das
+                                    empresas ponto-com.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Personalidades e pioneiros</h3>
+                                <ul class="marco-lista">
+                                    <li><strong>Tim Berners-Lee:</strong> criou o HTML, o HTTP e as URLs, e fundou o
+                                        W3C.</li>
+                                    <li><strong>Robert Cailliau:</strong> colaborou na difusão do projeto da web no
+                                        CERN.</li>
+                                    <li><strong>Marc Andreessen:</strong> participou do Mosaic e fundou a Netscape.</li>
+                                    <li><strong>James Gosling:</strong> criou o Java na Sun Microsystems.</li>
+                                    <li><strong>Brendan Eich:</strong> criou o JavaScript na Netscape.</li>
+                                    <li><strong>Guido van Rossum:</strong> criou o Python, lançado em 1991.</li>
+                                    <li><strong>Rasmus Lerdorf:</strong> deu origem ao PHP.</li>
+                                    <li><strong>Linus Torvalds:</strong> lançou o kernel Linux em 1991.</li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Tecnologias e linguagens surgidas</h3>
+                                <ul class="marco-tecnologias">
+                                    <li>HTML</li>
+                                    <li>HTTP e URLs</li>
+                                    <li>Python</li>
+                                    <li>Linux</li>
+                                    <li>Java</li>
+                                    <li>JavaScript</li>
+                                    <li>PHP</li>
+                                    <li>Ruby</li>
+                                    <li>MySQL</li>
+                                    <li>CSS</li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Principais marcos e características</h3>
+                                <p>
+                                    Em 1993, o CERN liberou o código da web sem cobrar royalties, decisão que
+                                    possibilitou seu crescimento mundial. O W3C foi fundado em 1994 para padronizar a
+                                    plataforma. O Java prometia "escreva uma vez, rode em qualquer lugar", e o
+                                    JavaScript, criado em poucos dias, virou a linguagem do navegador. O Linux e o
+                                    movimento de código aberto ganharam força.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Impacto e legado</h3>
+                                <p>
+                                    A web transformou o computador em meio de comunicação e comércio, e o navegador
+                                    se tornou uma plataforma de software. Praticamente toda a programação atual —
+                                    front-end, back-end, APIs, serviços — nasce das escolhas feitas nessa década.
+                                </p>
+                            </section>
+                        </div>
+                    </div>
+                </article>
+            </li>
+
+            <li class="marco">
+                <article class="marco-artigo" id="web2-mobile" aria-labelledby="titulo-web2-mobile">
+                    <header class="marco-cabecalho">
+                        <p class="marco-periodo">2000–2009</p>
+                        <h2 id="titulo-web2-mobile">Web 2.0, código aberto e mobilidade</h2>
+                    </header>
+
+                    <div class="marco-corpo">
+                        <figure class="marco-figura">
+                            <img src="../assets/img/historia/iphone-2007.jpg"
+                                alt="Primeiro iPhone, apresentado em 2007" loading="lazy" decoding="async">
+                            <figcaption>O primeiro iPhone, de 2007, inaugurou a era dos aplicativos móveis e da web no
+                                bolso.</figcaption>
+                        </figure>
+
+                        <div class="marco-texto">
+                            <section class="marco-secao">
+                                <h3>Contexto histórico</h3>
+                                <p>
+                                    A banda larga se popularizou e a web passou de vitrine para plataforma de
+                                    participação. Redes sociais como Orkut e Facebook, o YouTube e o Twitter
+                                    transformaram usuários em produtores de conteúdo. A crise financeira de 2008
+                                    afetou o mercado, mas a computação em nuvem e os smartphones abriram novos
+                                    caminhos.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Personalidades e pioneiros</h3>
+                                <ul class="marco-lista">
+                                    <li><strong>Anders Hejlsberg:</strong> liderou a criação do C# e da plataforma
+                                        .NET.</li>
+                                    <li><strong>David Heinemeier Hansson:</strong> criou o Ruby on Rails, difundindo
+                                        convenções sobre configuração.</li>
+                                    <li><strong>John Resig:</strong> criou o jQuery, simplificando o JavaScript no
+                                        navegador.</li>
+                                    <li><strong>Linus Torvalds:</strong> criou o Git em 2005.</li>
+                                    <li><strong>Steve Jobs:</strong> apresentou o iPhone em 2007.</li>
+                                    <li><strong>Andy Rubin e a equipe Android:</strong> lançaram o Android em 2008.
+                                    </li>
+                                    <li><strong>Jeff Dean e Sanjay Ghemawat:</strong> desenvolveram o MapReduce, base
+                                        do processamento de big data.</li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Tecnologias e linguagens surgidas</h3>
+                                <ul class="marco-tecnologias">
+                                    <li>C# e .NET</li>
+                                    <li>Scala</li>
+                                    <li>Ruby on Rails</li>
+                                    <li>Git e GitHub</li>
+                                    <li>jQuery</li>
+                                    <li>Hadoop</li>
+                                    <li>AWS S3 e EC2</li>
+                                    <li>Android</li>
+                                    <li>iOS SDK</li>
+                                    <li>Node.js</li>
+                                    <li>Go</li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Principais marcos e características</h3>
+                                <p>
+                                    O AJAX permitiu atualizar páginas sem recarregá-las, e o conceito de Web 2.0
+                                    resumiu essa nova web interativa. O Git e o GitHub mudaram a forma de colaborar em
+                                    código. A Amazon lançou serviços de nuvem que permitiam alugar infraestrutura por
+                                    demanda. Com o iPhone e o Android, os aplicativos móveis se tornaram um mercado
+                                    próprio.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Impacto e legado</h3>
+                                <p>
+                                    A computação em nuvem virou padrão, a colaboração aberta se tornou rotina e o
+                                    desenvolvimento mobile passou a orientar o design de produtos. Essas mudanças
+                                    prepararam o terreno para a década seguinte, marcada por dados e automação.
+                                </p>
+                            </section>
+                        </div>
+                    </div>
+                </article>
+            </li>
+
+            <li class="marco">
+                <article class="marco-artigo" id="nuvem-dados" aria-labelledby="titulo-nuvem-dados">
+                    <header class="marco-cabecalho">
+                        <p class="marco-periodo">2010–2019</p>
+                        <h2 id="titulo-nuvem-dados">Dados, containers e aprendizado de máquina</h2>
+                    </header>
+
+                    <div class="marco-corpo">
+                        <figure class="marco-figura">
+                            <img src="../assets/img/historia/data-center.jpg"
+                                alt="Fileiras de servidores em um data center" loading="lazy" decoding="async">
+                            <figcaption>Data centers passaram a concentrar o processamento de aplicações e o
+                                treinamento de modelos.</figcaption>
+                        </figure>
+
+                        <div class="marco-texto">
+                            <section class="marco-secao">
+                                <h3>Contexto histórico</h3>
+                                <p>
+                                    A quantidade de dados gerados cresceu de forma acelerada, junto com a capacidade
+                                    das GPUs. Em 2012, a rede neural AlexNet venceu uma competição de reconhecimento
+                                    de imagens e mostrou o potencial do aprendizado profundo. Serviços de streaming,
+                                    aplicativos móveis e plataformas digitais passaram a depender de infraestrutura
+                                    distribuída. A privacidade entrou na pauta com o GDPR, na Europa.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Personalidades e pioneiros</h3>
+                                <ul class="marco-lista">
+                                    <li><strong>Geoffrey Hinton, Yann LeCun e Yoshua Bengio:</strong> receberam o
+                                        Prêmio Turing de 2018 pelo trabalho em aprendizado profundo.</li>
+                                    <li><strong>Solomon Hykes:</strong> criou o Docker, popularizando contêineres.</li>
+                                    <li><strong>Graydon Hoare:</strong> criou o Rust, focado em segurança de memória.
+                                    </li>
+                                    <li><strong>Anders Hejlsberg:</strong> liderou a criação do TypeScript.</li>
+                                    <li><strong>Chris Lattner:</strong> criou o Swift na Apple.</li>
+                                    <li><strong>Jordan Walke:</strong> criou o React no Facebook.</li>
+                                    <li><strong>Evan You:</strong> criou o Vue.js.</li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Tecnologias e linguagens surgidas</h3>
+                                <ul class="marco-tecnologias">
+                                    <li>Rust</li>
+                                    <li>Kotlin</li>
+                                    <li>TypeScript</li>
+                                    <li>React</li>
+                                    <li>Docker</li>
+                                    <li>Kubernetes</li>
+                                    <li>Swift</li>
+                                    <li>Vue.js</li>
+                                    <li>TensorFlow</li>
+                                    <li>PyTorch</li>
+                                    <li>WebAssembly</li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Principais marcos e características</h3>
+                                <p>
+                                    Contêineres e orquestração mudaram a forma de implantar sistemas, favorecendo
+                                    microsserviços e infraestrutura como código. Aplicações de página única (SPAs)
+                                    tornaram as interfaces mais dinâmicas. O aprendizado de máquina saiu da pesquisa e
+                                    chegou à produção, em recomendações, reconhecimento de voz e visão computacional.
+                                    O WebAssembly permitiu rodar outras linguagens no navegador com alto desempenho.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Impacto e legado</h3>
+                                <p>
+                                    A computação se tornou distribuída por padrão, e a IA aplicada passou a fazer
+                                    parte do cotidiano. O código aberto consolidou-se como modelo dominante de
+                                    colaboração, e a segurança de memória e a observabilidade ganharam importância
+                                    crescente.
+                                </p>
+                            </section>
+                        </div>
+                    </div>
+                </article>
+            </li>
+
+            <li class="marco">
+                <article class="marco-artigo" id="ia-generativa" aria-labelledby="titulo-ia-generativa">
+                    <header class="marco-cabecalho">
+                        <p class="marco-periodo">2020–hoje</p>
+                        <h2 id="titulo-ia-generativa">IA generativa, segurança e o futuro da programação</h2>
+                    </header>
+
+                    <div class="marco-corpo">
+                        <figure class="marco-figura">
+                            <img src="../assets/img/historia/gpu-cluster.jpg"
+                                alt="Cluster de GPUs em um data center de pesquisa" loading="lazy"
+                                decoding="async">
+                            <figcaption>Clusters de GPUs, como este do CSIRO, passaram a ser a infraestrutura típica do
+                                treinamento de modelos.</figcaption>
+                        </figure>
+
+                        <div class="marco-texto">
+                            <section class="marco-secao">
+                                <h3>Contexto histórico</h3>
+                                <p>
+                                    A pandemia acelerou a digitalização de serviços, o trabalho remoto e o uso de
+                                    nuvem. Modelos de linguagem cresceram em escala: o GPT-3 foi apresentado em 2020 e
+                                    o ChatGPT chegou ao público em 2022. Ao mesmo tempo, ataques à cadeia de
+                                    suprimentos de software, como o Log4Shell em 2021, mostraram a dependência de
+                                    bibliotecas compartilhadas. Leis de proteção de dados, como a LGPD no Brasil,
+                                    passaram a valer.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Personalidades e pioneiros</h3>
+                                <ul class="marco-lista">
+                                    <li><strong>Equipes de pesquisa em IA:</strong> laboratórios como OpenAI, DeepMind,
+                                        Anthropic e Meta AI impulsionaram modelos de linguagem e imagem.</li>
+                                    <li><strong>Linus Torvalds e a comunidade do kernel:</strong> abriram espaço para o
+                                        Rust no kernel Linux em 2022.</li>
+                                    <li><strong>Comunidades de código aberto:</strong> mantêm as bibliotecas que
+                                        sustentam a maior parte dos sistemas atuais.</li>
+                                    <li><strong>Pesquisadores de segurança:</strong> investigam vulnerabilidades e
+                                        padrões de resposta a incidentes.</li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Tecnologias e linguagens surgidas</h3>
+                                <ul class="marco-tecnologias">
+                                    <li>Modelos de linguagem</li>
+                                    <li>Assistentes de código</li>
+                                    <li>TypeScript</li>
+                                    <li>Rust</li>
+                                    <li>Go</li>
+                                    <li>Python</li>
+                                    <li>WebGPU</li>
+                                    <li>Edge computing</li>
+                                    <li>SBOM</li>
+                                    <li>Computação quântica</li>
+                                </ul>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Principais marcos e características</h3>
+                                <p>
+                                    Assistentes de código passaram a sugerir funções inteiras, explicar erros e gerar
+                                    testes, mudando o dia a dia de quem programa. A segurança da cadeia de
+                                    suprimentos virou prioridade, com listas de componentes (SBOM) e verificação de
+                                    dependências. A computação de borda aproximou o processamento dos usuários, e a
+                                    computação quântica segue em fase experimental, com linguagens e kits próprios.
+                                </p>
+                            </section>
+
+                            <section class="marco-secao">
+                                <h3>Impacto e legado</h3>
+                                <p>
+                                    O papel de quem programa se desloca para especificar problemas, revisar
+                                    resultados e orquestrar ferramentas. A ética, a transparência dos modelos e a
+                                    verificação do código gerado se tornam parte essencial da formação profissional.
+                                    A história continua sendo escrita agora, e o CodeAtlas acompanha cada capítulo.
+                                </p>
+                            </section>
+                        </div>
+                    </div>
+                </article>
+            </li>
+
+        </ol>
+
+        <section class="historia-fechamento">
+            <h2>A história continua</h2>
+            <p>
+                Cada geração de programadores herdou as ideias da anterior e acrescentou algo novo. Conhecer essa
+                trajetória ajuda a entender por que as linguagens funcionam como funcionam e a imaginar o que vem
+                depois.
+            </p>
+            <p class="historia-cta">Explore o CodeAtlas e descubra como essa história aparece nas linguagens e áreas
+                de hoje.</p>
+
+            <div class="historia-links">
+                <a href="Linguagens.html">Conhecer as linguagens</a>
+                <a href="Areas.html">Explorar as áreas</a>
+            </div>
+        </section>
+
+        <section class="historia-fontes" aria-labelledby="titulo-fontes">
+            <h2 id="titulo-fontes">Créditos das imagens</h2>
+            <ul>
+                <li>
+                    Ada Lovelace — daguerreótipo de Antoine Claudet (1843).
+                    <a href="https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png"
+                        target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, domínio público.
+                </li>
+                <li>
+                    ENIAC — troca de válvula.
+                    <a href="https://commons.wikimedia.org/wiki/File:ENIAC-changing_a_tube.jpg" target="_blank"
+                        rel="noopener noreferrer">Wikimedia Commons</a>, domínio público.
+                </li>
+                <li>
+                    Grace Hopper — retrato oficial da Marinha dos Estados Unidos.
+                    <a href="https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered).jpg"
+                        target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, domínio público.
+                </li>
+                <li>
+                    PDP-11 — fotografia de Jeff Keyzer.
+                    <a href="https://commons.wikimedia.org/wiki/File:DEC_PDP-11-40_Minicomputer,_1973,_Technisches_Museum_Wien_(edited,_white_background).jpg"
+                        target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 2.0.
+                </li>
+                <li>
+                    IBM PC 5150.
+                    <a href="https://commons.wikimedia.org/wiki/File:IBM_PC_5150.jpg" target="_blank"
+                        rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 3.0.
+                </li>
+                <li>
+                    Tim Berners-Lee — fotografia da Web Summit (2025).
+                    <a href="https://commons.wikimedia.org/wiki/File:Tim_Berners-Lee_at_the_2025_Web_Summit_(Cropped).jpg"
+                        target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY 4.0.
+                </li>
+                <li>
+                    Primeiro iPhone — fotografia de Arnold Reinhold.
+                    <a href="https://commons.wikimedia.org/wiki/File:First_iPhone_Macworld_2007_DSCF1286.agr.jpg"
+                        target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 4.0.
+                </li>
+                <li>
+                    Data center da Wikimedia Foundation — fotografia de Victorgrigas.
+                    <a href="https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_13.jpg"
+                        target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY-SA 3.0.
+                </li>
+                <li>
+                    Cluster de GPUs do CSIRO.
+                    <a href="https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_11313_The_CSIRO_GPU_cluster_at_the_data_centre.jpg"
+                        target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>, CC BY 3.0.
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h3>CodeAtlas</h3>
+                <p>O arquivo definitivo sobre as tecnologias do mundo da programação.</p>
+            </div>
+
+            <div>
+                <h4>SEÇÕES</h4>
+                <a href="index.html">Home</a>
+                <a href="Linguagens.html">Linguagens</a>
+                <a href="Areas.html">Áreas</a>
+                <a href="Historia.html">História</a>
+            </div>
+
+            <div>
+                <h4>Mais Informações</h4>
+                <a href="Contatos.html">Contato</a>
+                <a href="https://github.com/nicolasronnick/CodeAtlas">Github</a>
+            </div>
+
+            <div>
+                <h4>Integrantes</h4>
+
+                <p> Nícolas Ronnick da Silva Soares</p>
+                <p> Pedro Henrique de Freitas Veras</p>
+                <p> João Victor Ribeiro Oliveira</p>
+                <p>José Erick</p>
+            </div>
+        </div>
+
+    </footer>
+</body>
+
+</html>
